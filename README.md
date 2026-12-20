@@ -1,6 +1,19 @@
-# Jellyfin Bio Updates
+<p align="center">
+  <img src="assets/logo.svg" alt="Logo Bio Updates" width="140">
+</p>
+
+<h1 align="center">Jellyfin Bio Updates</h1>
+
+<p align="center">
+  <a href="https://github.com/abarthau/Jellyfin-BioUpdates/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/abarthau/Jellyfin-BioUpdates?label=version"></a>
+  <img alt="Jellyfin 12.x" src="https://img.shields.io/badge/Jellyfin-12.x-aa5cc3">
+  <a href="LICENSE"><img alt="Licence GPL v3" src="https://img.shields.io/github/license/abarthau/Jellyfin-BioUpdates"></a>
+  <a href="https://github.com/abarthau/Jellyfin-BioUpdates/wiki"><img alt="Wiki" src="https://img.shields.io/badge/docs-wiki-00a4dc"></a>
+</p>
 
 Plugin Jellyfin qui **complète et met à jour les photos et biographies des acteurs** (et de toutes les personnes : réalisateurs, scénaristes…).
+
+![Avant / après](assets/before-after.svg)
 
 - 🔍 **Recherche les éléments manquants** : photo, biographie, date et lieu de naissance, date de décès.
 - 🔄 **Rafraîchit les fiches existantes** qui n'ont pas été mises à jour depuis plus d'un an (durée réglable).
@@ -9,7 +22,9 @@ Plugin Jellyfin qui **complète et met à jour les photos et biographies des act
 - 🔒 Respecte les verrous Jellyfin (fiche verrouillée, champ « Présentation » verrouillé).
 - 🧪 Mode simulation pour voir ce qui serait modifié sans rien enregistrer.
 
-Compatible **Jellyfin 12.x** (.NET 10).
+Compatible **Jellyfin 12.x** (.NET 10). Documentation complète dans le **[wiki](https://github.com/abarthau/Jellyfin-BioUpdates/wiki)**.
+
+![Fonctionnement](assets/how-it-works.svg)
 
 ## Installation
 

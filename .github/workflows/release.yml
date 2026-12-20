@@ -41,6 +41,7 @@ jobs:
         run: |
           $version = "${{ github.ref_name }}".TrimStart('v')
           if ($version.Split('.').Count -eq 3) { $version = "$version.0" }
+          git fetch --force origin "refs/tags/${{ github.ref_name }}:refs/tags/${{ github.ref_name }}"
           $changelog = git tag -l --format='%(contents)' "${{ github.ref_name }}" | Out-String
           ./build.ps1 -Version $version -Changelog $changelog.Trim() -Repository "${{ github.repository }}"
           "VERSION=$version" >> $env:GITHUB_ENV

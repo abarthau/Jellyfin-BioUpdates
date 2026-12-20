@@ -1,0 +1,1 @@
+Bio Updates · Licence GPL v3 · Données [TMDb](https://www.themoviedb.org), [Wikipedia](https://www.wikipedia.org) (CC BY-SA 4.0), [Wikidata](https://www.wikidata.org) · *Ce produit utilise l'API TMDb mais n'est ni approuvé ni certifié par TMDb.*

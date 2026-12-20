@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b1f3b"/>
+      <stop offset="1" stop-color="#0d1020"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#aa5cc3"/>
+      <stop offset="1" stop-color="#00a4dc"/>
+    </linearGradient>
+    <clipPath id="photo">
+      <rect x="92" y="118" width="150" height="190" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <!-- Fond -->
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+
+  <!-- Fiche acteur -->
+  <rect x="64" y="92" width="384" height="300" rx="34" fill="#ffffff" fill-opacity="0.06" stroke="url(#accent)" stroke-width="8"/>
+
+  <!-- Photo -->
+  <rect x="92" y="118" width="150" height="190" rx="18" fill="url(#accent)"/>
+  <g clip-path="url(#photo)" fill="#ffffff" fill-opacity="0.92">
+    <circle cx="167" cy="188" r="38"/>
+    <path d="M97 318c4-52 34-82 70-82s66 30 70 82z"/>
+  </g>
+
+  <!-- Lignes de biographie -->
+  <g fill="#ffffff">
+    <rect x="270" y="130" width="146" height="20" rx="10" fill-opacity="0.95"/>
+    <rect x="270" y="170" width="120" height="12" rx="6" fill-opacity="0.55"/>
+    <rect x="270" y="198" width="146" height="12" rx="6" fill-opacity="0.55"/>
+    <rect x="270" y="226" width="132" height="12" rx="6" fill-opacity="0.55"/>
+    <rect x="270" y="254" width="146" height="12" rx="6" fill-opacity="0.55"/>
+    <rect x="270" y="282" width="96" height="12" rx="6" fill-opacity="0.55"/>
+    <rect x="92" y="332" width="230" height="12" rx="6" fill-opacity="0.35"/>
+  </g>
+
+  <!-- Badge de mise à jour -->
+  <circle cx="392" cy="384" r="80" fill="url(#accent)" stroke="#0d1020" stroke-width="12"/>
+  <g fill="none" stroke="#ffffff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M352 372a42 42 0 0 1 72-22"/>
+    <path d="M432 396a42 42 0 0 1-72 22"/>
+  </g>
+  <g fill="#ffffff">
+    <path d="M436 322l2 40-38-12z"/>
+    <path d="M348 446l-2-40 38 12z"/>
+  </g>
+</svg>

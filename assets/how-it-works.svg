@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#171a33"/>
+      <stop offset="1" stop-color="#0c1a2a"/>
+    </linearGradient>
+    <linearGradient id="hacc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#aa5cc3"/>
+      <stop offset="1" stop-color="#00a4dc"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#7f88b8"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="560" rx="24" fill="url(#hbg)"/>
+  <text x="48" y="66" font-size="30" font-weight="700" fill="#ffffff">Comment fonctionne Bio Updates</text>
+  <rect x="50" y="82" width="180" height="5" rx="2.5" fill="url(#hacc)"/>
+
+  <!-- Étapes -->
+  <g font-size="17" fill="#c9cde6">
+    <!-- 1 -->
+    <rect x="48" y="128" width="200" height="300" rx="18" fill="#ffffff" fill-opacity="0.05" stroke="#3a4070"/>
+    <circle cx="82" cy="164" r="20" fill="url(#hacc)"/>
+    <text x="82" y="171" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">1</text>
+    <text x="112" y="171" font-size="20" font-weight="700" fill="#fff">Tri</text>
+    <text x="68" y="216">Chaque personne</text>
+    <text x="68" y="240">de la bibliothèque</text>
+    <text x="68" y="282" fill="#8ee3a8">✓ Il manque photo,</text>
+    <text x="68" y="306" fill="#8ee3a8">   bio ou dates</text>
+    <text x="68" y="340" fill="#8ee3a8">✓ Fiche de + d'un an</text>
+    <text x="68" y="386" fill="#ff9b9b">✗ Fiche verrouillée</text>
+    <text x="68" y="410" fill="#ff9b9b">✗ Fiche à jour</text>
+
+    <!-- 2 -->
+    <rect x="280" y="128" width="200" height="300" rx="18" fill="#ffffff" fill-opacity="0.05" stroke="#3a4070"/>
+    <circle cx="314" cy="164" r="20" fill="url(#hacc)"/>
+    <text x="314" y="171" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">2</text>
+    <text x="344" y="171" font-size="20" font-weight="700" fill="#fff">Identification</text>
+    <text x="300" y="216">ID TMDb</text>
+    <text x="300" y="246" fill="#7f88b8">  ↳ sinon ID IMDb</text>
+    <text x="300" y="276" fill="#7f88b8">  ↳ sinon nom exact</text>
+    <text x="300" y="306" fill="#7f88b8">     (sans homonyme)</text>
+    <text x="300" y="356">Puis entité</text>
+    <text x="300" y="380">Wikidata liée</text>
+
+    <!-- 3 -->
+    <rect x="512" y="128" width="200" height="300" rx="18" fill="#ffffff" fill-opacity="0.05" stroke="#3a4070"/>
+    <circle cx="546" cy="164" r="20" fill="url(#hacc)"/>
+    <text x="546" y="171" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">3</text>
+    <text x="576" y="171" font-size="20" font-weight="700" fill="#fff">Collecte</text>
+    <text x="532" y="216" font-weight="700" fill="#01b4e4">TMDb</text>
+    <text x="532" y="240">bio, photos, dates</text>
+    <text x="532" y="284" font-weight="700" fill="#ffffff">Wikipedia</text>
+    <text x="532" y="308">article complet</text>
+    <text x="532" y="352" font-weight="700" fill="#9bd48f">Wikidata</text>
+    <text x="532" y="376">dates, lieu, photo</text>
+    <text x="532" y="400">Commons</text>
+
+    <!-- 4 -->
+    <rect x="744" y="128" width="200" height="300" rx="18" fill="#ffffff" fill-opacity="0.05" stroke="#3a4070"/>
+    <circle cx="778" cy="164" r="20" fill="url(#hacc)"/>
+    <text x="778" y="171" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">4</text>
+    <text x="808" y="171" font-size="20" font-weight="700" fill="#fff">Choix</text>
+    <text x="764" y="216">Bio la plus longue</text>
+    <text x="764" y="240">dans votre langue</text>
+    <text x="764" y="264" fill="#7f88b8">(sinon en anglais)</text>
+    <text x="764" y="308">Filmographie, prix,</text>
+    <text x="764" y="332">références retirés</text>
+    <text x="764" y="376">Photo TMDb la</text>
+    <text x="764" y="400">mieux notée</text>
+
+    <!-- 5 -->
+    <rect x="976" y="128" width="176" height="300" rx="18" fill="url(#hacc)" fill-opacity="0.18" stroke="#00a4dc"/>
+    <circle cx="1010" cy="164" r="20" fill="url(#hacc)"/>
+    <text x="1010" y="171" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">5</text>
+    <text x="1040" y="171" font-size="20" font-weight="700" fill="#fff">Mise à jour</text>
+    <text x="996" y="216">Photo</text>
+    <text x="996" y="240">Biographie</text>
+    <text x="996" y="264">Naissance / décès</text>
+    <text x="996" y="288">Lieu de naissance</text>
+    <text x="996" y="332">+ source citée</text>
+    <text x="996" y="376">Date mémorisée</text>
+    <text x="996" y="400" fill="#7f88b8">→ revue dans 1 an</text>
+  </g>
+
+  <!-- Flèches -->
+  <g stroke="#7f88b8" stroke-width="3" marker-end="url(#arrow)">
+    <line x1="250" y1="278" x2="276" y2="278"/>
+    <line x1="482" y1="278" x2="508" y2="278"/>
+    <line x1="714" y1="278" x2="740" y2="278"/>
+    <line x1="946" y1="278" x2="972" y2="278"/>
+  </g>
+
+  <!-- Pied -->
+  <rect x="48" y="460" width="1104" height="64" rx="16" fill="#ffffff" fill-opacity="0.04"/>
+  <text x="72" y="500" font-size="17" fill="#aab0d6">⏱ Tâche planifiée chaque dimanche à 3 h  ·  🧪 Mode simulation  ·  🔒 Respect des verrous  ·  ↻ Personne introuvable : nouvel essai après 30 jours</text>
+</svg>

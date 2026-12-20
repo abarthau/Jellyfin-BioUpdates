@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#171a33"/>
+      <stop offset="1" stop-color="#0c1a2a"/>
+    </linearGradient>
+    <linearGradient id="bacc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#aa5cc3"/>
+      <stop offset="1" stop-color="#00a4dc"/>
+    </linearGradient>
+    <linearGradient id="photoGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9b48a"/>
+      <stop offset="1" stop-color="#8a5a44"/>
+    </linearGradient>
+    <clipPath id="ph1"><rect x="80" y="150" width="170" height="240" rx="12"/></clipPath>
+    <clipPath id="ph2"><rect x="660" y="150" width="170" height="240" rx="12"/></clipPath>
+  </defs>
+  <rect width="1200" height="600" rx="24" fill="url(#bbg)"/>
+
+  <!-- AVANT -->
+  <text x="60" y="80" font-size="28" font-weight="700" fill="#ff9b9b">Avant</text>
+  <rect x="56" y="104" width="504" height="440" rx="20" fill="#ffffff" fill-opacity="0.04" stroke="#3a4070"/>
+  <rect x="80" y="150" width="170" height="240" rx="12" fill="#262a45"/>
+  <g clip-path="url(#ph1)" fill="#3a3f63">
+    <circle cx="165" cy="240" r="42"/>
+    <path d="M88 400c4-70 38-104 77-104s73 34 77 104z"/>
+  </g>
+  <text x="274" y="176" font-size="28" font-weight="700" fill="#ffffff">Camille Martin</text>
+  <text x="274" y="210" font-size="17" fill="#6c7299">Date de naissance : —</text>
+  <text x="274" y="236" font-size="17" fill="#6c7299">Lieu de naissance : —</text>
+  <rect x="80" y="420" width="456" height="96" rx="10" fill="#ffffff" fill-opacity="0.03" stroke="#3a4070" stroke-dasharray="6 6"/>
+  <text x="308" y="474" text-anchor="middle" font-size="18" fill="#6c7299" font-style="italic">Aucune biographie</text>
+
+  <!-- Flèche -->
+  <circle cx="600" cy="324" r="34" fill="url(#bacc)"/>
+  <path d="M586 324h24M600 310l14 14-14 14" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- APRÈS -->
+  <text x="640" y="80" font-size="28" font-weight="700" fill="#8ee3a8">Après</text>
+  <rect x="636" y="104" width="508" height="440" rx="20" fill="#ffffff" fill-opacity="0.05" stroke="#00a4dc"/>
+  <rect x="660" y="150" width="170" height="240" rx="12" fill="url(#bacc)"/>
+  <g clip-path="url(#ph2)">
+    <rect x="660" y="150" width="170" height="240" fill="#5b4b7a"/>
+    <circle cx="745" cy="236" r="44" fill="url(#photoGrad)"/>
+    <path d="M699 240c-6-44 18-68 46-68s54 24 46 68c-4-22-22-34-46-34s-42 12-46 34z" fill="#2b1d17"/>
+    <path d="M668 400c4-72 38-104 77-104s73 32 77 104z" fill="#1e2a44"/>
+    <path d="M728 296l17 26 17-26z" fill="#e8e8f0"/>
+  </g>
+  <text x="854" y="176" font-size="28" font-weight="700" fill="#ffffff">Camille Martin</text>
+  <text x="854" y="210" font-size="17" fill="#c9cde6">Né le 12 mars 1974</text>
+  <text x="854" y="236" font-size="17" fill="#c9cde6">Lyon, France</text>
+  <g font-size="14" fill="#ffffff">
+    <rect x="854" y="256" width="84" height="26" rx="13" fill="#01b4e4" fill-opacity="0.25"/>
+    <text x="896" y="274" text-anchor="middle">TMDb</text>
+    <rect x="946" y="256" width="100" height="26" rx="13" fill="#ffffff" fill-opacity="0.15"/>
+    <text x="996" y="274" text-anchor="middle">Wikipedia</text>
+  </g>
+  <g font-size="15" fill="#c9cde6">
+    <text x="660" y="436">Camille Martin est un acteur et réalisateur français. Formé</text>
+    <text x="660" y="458">au Conservatoire, il débute au théâtre avant de se faire</text>
+    <text x="660" y="480">connaître au cinéma dans les années 2000…</text>
+    <text x="660" y="508" font-size="13" font-weight="700" fill="#ffffff">JEUNESSE · CARRIÈRE · VIE PRIVÉE</text>
+    <text x="660" y="530" font-size="12" fill="#7f88b8">Source : Wikipedia, texte sous licence CC BY-SA 4.0.</text>
+  </g>
+  <text x="600" y="580" text-anchor="middle" font-size="13" fill="#5d6390">Illustration : personne fictive.</text>
+</svg>
