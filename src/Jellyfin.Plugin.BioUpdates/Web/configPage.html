@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <title>Bio Updates</title>
+</head>
+<body>
+<div id="BioUpdatesConfigPage" data-role="page" class="page type-interior pluginConfigurationPage" data-require="emby-input,emby-button,emby-select,emby-checkbox">
+    <div data-role="content">
+        <div class="content-primary">
+            <form id="BioUpdatesConfigForm">
+                <div class="verticalSection">
+                    <h2 class="sectionTitle">Bio Updates</h2>
+                    <p>Complète les photos et biographies manquantes des acteurs, et rafraîchit les fiches qui n'ont pas été mises à jour depuis un certain temps. Sources : TMDb, Wikipedia et Wikidata.</p>
+                </div>
+
+                <h3>Sources</h3>
+                <div class="inputContainer">
+                    <label class="inputLabel inputLabelUnfocused" for="TmdbApiKey">Clé API TMDb</label>
+                    <input id="TmdbApiKey" name="TmdbApiKey" type="password" is="emby-input" autocomplete="off" />
+                    <div class="fieldDescription">Clé API v3 ou jeton de lecture v4, à créer gratuitement sur themoviedb.org (Paramètres &gt; API). Sans clé, seules Wikipedia et Wikidata sont utilisées.</div>
+                </div>
+                <div class="inputContainer">
+                    <label class="inputLabel inputLabelUnfocused" for="PreferredLanguage">Langue préférée</label>
+                    <input id="PreferredLanguage" name="PreferredLanguage" type="text" is="emby-input" placeholder="fr" />
+                    <div class="fieldDescription">Code langue (ex : fr, en, de, fr-CA). Vide = langue des métadonnées du serveur.</div>
+                </div>
+                <div class="checkboxContainer checkboxContainer-withDescription">
+                    <label class="emby-checkbox-label">
+                        <input id="FallbackToEnglish" type="checkbox" is="emby-checkbox" />
+                        <span>Utiliser l'anglais si rien n'existe dans la langue préférée</span>
+                    </label>
+                </div>
+                <div class="checkboxContainer checkboxContainer-withDescription">
+                    <label class="emby-checkbox-label">
+                        <input id="UseWikipedia" type="checkbox" is="emby-checkbox" />
+                        <span>Utiliser Wikipedia pour des biographies plus complètes</span>
+                    </label>
+                </div>
+                <div class="checkboxContainer checkboxContainer-withDescription">
+                    <label class="emby-checkbox-label">
+                        <input id="IncludeWikipediaSections" type="checkbox" is="emby-checkbox" />
+                        <span>Inclure tout l'article (jeunesse, carrière, vie privée…) et pas seulement l'introduction</span>
+                    </label>
+                    <div class="fieldDescription checkboxFieldDescription">Les filmographies, distinctions, références et liens externes sont toujours exclus.</div>
+                </div>
+                <div class="checkboxContainer checkboxContainer-withDescription">
+                    <label class="emby-checkbox-label">
+                        <input id="AllowNameSearch" type="checkbox" is="emby-checkbox" />
+                        <span>Rechercher par nom les personnes sans identifiant TMDb/IMDb</span>
+                    </label>
+                    <div class="fieldDescription checkboxFieldDescription">Seules les correspondances exactes et sans homonyme sont retenues.</div>
+                </div>
+
+                <h3>Que mettre à jour ?</h3>
+                <div class="checkboxContainer">
+                    <label class="emby-checkbox-label">
+                        <input id="UpdateBiographies" type="checkbox" is="emby-checkbox" />
+                        <span>Biographies</span>
+                    </label>
+                </div>
+                <div class="checkboxContainer">
+                    <label class="emby-checkbox-label">
+                        <input id="UpdateImages" type="checkbox" is="emby-checkbox" />
+                        <span>Photos</span>
+                    </label>
+                </div>
+                <div class="checkboxContainer">
+                    <label class="emby-checkbox-label">
+                        <input id="ReplaceExistingImages" type="checkbox" is="emby-checkbox" />
+                        <span>Remplacer les photos existantes des fiches obsolètes</span>
+                    </label>
+                </div>
+                <div class="checkboxContainer">
+                    <label class="emby-checkbox-label">
+                        <input id="UpdateBirthDeath" type="checkbox" is="emby-checkbox" />
+                        <span>Dates de naissance / décès et lieu de naissance</span>
+                    </label>
+                </div>
+
+                <h3>Règles</h3>
+                <div class="inputContainer">
+                    <label class="inputLabel inputLabelUnfocused" for="RefreshAfterDays">Rafraîchir les fiches non mises à jour depuis (jours)</label>
+                    <input id="RefreshAfterDays" name="RefreshAfterDays" type="number" is="emby-input" min="1" />
+                </div>
+                <div class="checkboxContainer checkboxContainer-withDescription">
+                    <label class="emby-checkbox-label">
+                        <input id="OnlyReplaceWithLongerBio" type="checkbox" is="emby-checkbox" />
+                        <span>Ne remplacer une biographie existante que par une plus longue</span>
+                    </label>
+                </div>
+                <div class="inputContainer">
+                    <label class="inputLabel inputLabelUnfocused" for="MaxBiographyLength">Longueur maximale de la biographie (caractères, 0 = illimitée)</label>
+                    <input id="MaxBiographyLength" name="MaxBiographyLength" type="number" is="emby-input" min="0" />
+                </div>
+                <div class="checkboxContainer checkboxContainer-withDescription">
+                    <label class="emby-checkbox-label">
+                        <input id="AppendSourceAttribution" type="checkbox" is="emby-checkbox" />
+                        <span>Ajouter la source en fin de biographie</span>
+                    </label>
+                    <div class="fieldDescription checkboxFieldDescription">Requis par la licence CC BY-SA pour les textes Wikipedia.</div>
+                </div>
+
+                <h3>Performances</h3>
+                <div class="inputContainer">
+                    <label class="inputLabel inputLabelUnfocused" for="MaxPersonsPerRun">Nombre maximal de personnes interrogées par exécution (0 = illimité)</label>
+                    <input id="MaxPersonsPerRun" name="MaxPersonsPerRun" type="number" is="emby-input" min="0" />
+                </div>
+                <div class="inputContainer">
+                    <label class="inputLabel inputLabelUnfocused" for="MaxParallelism">Traitements en parallèle (1 à 8)</label>
+                    <input id="MaxParallelism" name="MaxParallelism" type="number" is="emby-input" min="1" max="8" />
+                </div>
+                <div class="checkboxContainer checkboxContainer-withDescription">
+                    <label class="emby-checkbox-label">
+                        <input id="DryRun" type="checkbox" is="emby-checkbox" />
+                        <span>Mode simulation (n'enregistre rien, écrit seulement dans les journaux)</span>
+                    </label>
+                </div>
+
+                <div>
+                    <button is="emby-button" type="submit" class="raised button-submit block emby-button">
+                        <span>Enregistrer</span>
+                    </button>
+                    <button is="emby-button" type="button" id="BioUpdatesRunNow" class="raised block emby-button">
+                        <span>Lancer la mise à jour maintenant</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script type="text/javascript">
+        (function () {
+            var pluginId = '5b6e1d1c-3f0a-4c5e-9b7a-8a2f4d6c1e90';
+            var taskKey = 'BioUpdatesUpdatePeople';
+            var texts = ['TmdbApiKey', 'PreferredLanguage'];
+            var numbers = ['RefreshAfterDays', 'MaxBiographyLength', 'MaxPersonsPerRun', 'MaxParallelism'];
+            var checks = ['FallbackToEnglish', 'UseWikipedia', 'IncludeWikipediaSections', 'AllowNameSearch',
+                'UpdateBiographies', 'UpdateImages', 'ReplaceExistingImages', 'UpdateBirthDeath',
+                'OnlyReplaceWithLongerBio', 'AppendSourceAttribution', 'DryRun'];
+            var page = document.querySelector('#BioUpdatesConfigPage');
+
+            page.addEventListener('pageshow', function () {
+                Dashboard.showLoadingMsg();
+                ApiClient.getPluginConfiguration(pluginId).then(function (config) {
+                    texts.forEach(function (k) { page.querySelector('#' + k).value = config[k] || ''; });
+                    numbers.forEach(function (k) { page.querySelector('#' + k).value = config[k]; });
+                    checks.forEach(function (k) { page.querySelector('#' + k).checked = !!config[k]; });
+                    Dashboard.hideLoadingMsg();
+                });
+            });
+
+            page.querySelector('#BioUpdatesConfigForm').addEventListener('submit', function (e) {
+                e.preventDefault();
+                Dashboard.showLoadingMsg();
+                ApiClient.getPluginConfiguration(pluginId).then(function (config) {
+                    texts.forEach(function (k) { config[k] = page.querySelector('#' + k).value.trim(); });
+                    numbers.forEach(function (k) { config[k] = parseInt(page.querySelector('#' + k).value, 10) || 0; });
+                    checks.forEach(function (k) { config[k] = page.querySelector('#' + k).checked; });
+                    if (config.RefreshAfterDays < 1) { config.RefreshAfterDays = 365; }
+                    if (config.MaxParallelism < 1) { config.MaxParallelism = 1; }
+                    ApiClient.updatePluginConfiguration(pluginId, config).then(function (result) {
+                        Dashboard.processPluginConfigurationUpdateResult(result);
+                    });
+                });
+                return false;
+            });
+
+            page.querySelector('#BioUpdatesRunNow').addEventListener('click', function () {
+                ApiClient.getScheduledTasks().then(function (tasks) {
+                    var task = tasks.filter(function (t) { return t.Key === taskKey; })[0];
+                    if (!task) {
+                        Dashboard.alert('Tâche introuvable.');
+                        return;
+                    }
+                    ApiClient.startScheduledTask(task.Id).then(function () {
+                        Dashboard.alert('Mise à jour lancée. Suivez la progression dans Tableau de bord > Tâches planifiées.');
+                    });
+                });
+            });
+        })();
+    </script>
+</div>
+</body>
+</html>

@@ -1,0 +1,12 @@
+[
+  {
+    "guid": "5b6e1d1c-3f0a-4c5e-9b7a-8a2f4d6c1e90",
+    "name": "Bio Updates",
+    "description": "Complète et met à jour les photos et biographies des acteurs (TMDb, Wikipedia, Wikidata).",
+    "overview": "Photos et biographies complètes des acteurs",
+    "owner": "abarthau",
+    "category": "Metadata",
+    "imageUrl": "",
+    "versions": []
+  }
+]
